@@ -100,8 +100,7 @@ More control is possible with the `.incremental` class and `.fragment` class.
 :::
 :::{.column width="50%" .fragment}
 
-```
-:::
+```markdown
 ::: {.fragment}
 Content A
 :::
@@ -257,14 +256,10 @@ abcdefghijklmnopqrstuvwxyzåäö
 This is subscript `H~2~O` H~2~O and superscript `2^10^` 2^10^
 
 ```markdown
-::: {.blockquote}
-This line is quoted.
-:::
+> This line is quoted.
 ```
 
-::: {.blockquote}
-This line is quoted.
-:::
+> This line is quoted.
 
 :::
 ::: {.column width="40%" .fragment}
@@ -294,13 +289,14 @@ Normal text\
 
 ## Buttons and badges
 
-`[button]{.btn}`  [button]{.btn}
+`[[button](http://example.com)]{.btn}`  [[button](http://example.com)]{.btn}
 
-`[button]{.btn .btn-primary}`  [button]{.btn .btn-primary}
+`[[button](http://example.com)]{.btn .btn-primary}`  [[button](http://example.com)]{.btn .btn-primary}
 
-`[button]{.btn .btn-secondary}`  [button]{.btn .btn-secondary}
+`[[button](http://example.com)]{.btn .btn-secondary}`  [[button](http://example.com)]{.btn .btn-secondary}
 
-`[button]{.btn .btn-tertiary}`  [button]{.btn .btn-tertiary}
+`[[button](http://example.com)]{.btn .btn-tertiary}`  [[button](http://example.com)]{.btn .btn-tertiary}
+
 
 `This is a [badge]{.badge .badge-primary}`  
 This is a [badge]{.badge .badge-primary}
@@ -360,18 +356,20 @@ In a Reveal.js presentation, `.aside` content is pushed to the bottom.
 ::: {.column width="50%" .fragment}
 
 ```markdown
-1. Incremental item 1
-2. Incremental item 2
+1. Item 1
+2. Item 2
+3. Item 3
 ```
 
-1. Incremental item 1
-2. Incremental item 2
-3. Incremental item 3
+1. Item 1
+2. Item 2
+3. Item 3
 
 ```markdown
 :::{.incremental}
 1. Incremental item 1
 2. Incremental item 2
+3. Incremental item 3
 :::
 ```
 
@@ -597,7 +595,7 @@ print(message)
 
 **Sizing pre-formatted inline code**
 
-```         
+```
 [`Sys.Date()`]{.largest}
 [`Sys.Date()`]{.larger}
 [`Sys.Date()`]{.large}
@@ -922,11 +920,11 @@ flowchart LR
   C --> E[Result two]
 ```
 
-## Colourful {background-color="#ABEBC6"}
+## Colorful {background-color="#ABEBC6"}
 
-`## Colourful {background-color="#ABEBC6"}`
+`## Colorful {background-color="#ABEBC6"}`
 
-This slide has a colourful background.
+This slide has a colorful background.
 
 ## Big image {background-image="assets/image.webp"}
 

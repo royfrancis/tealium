@@ -28,7 +28,6 @@ toastui:
     timezone:
       zones:
         - timezoneName: Europe/Stockholm
-    # colours follow the site palette in styles.scss: session is $tertiary with $primary, extra is $accent
     calendars:
       - id: "session"
         name: "Session"

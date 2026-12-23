@@ -39,8 +39,8 @@ website:
       - text: "About"
         href: "home_about.qmd"
       - icon: github
-        aria-label: "GitHub"
         href: https://github.com/royfrancis/tealium
+        aria-label: "GitHub repository"
   # configure the shared page footer
   page-footer:
     # hide the footer's top border
@@ -98,8 +98,6 @@ format:
     date: last-modified
     # format displayed dates with day, month, and year
     date-format: "DD-MMM-YYYY"
-    # use this image as the default page image, for listing
-    image: "assets/images/featured.webp"
     # images can be opened in a lightbox
     lightbox: auto
   # configure Reveal.js presentation output
@@ -146,8 +144,6 @@ format:
     chalkboard: true
     # show icons in callout blocks
     callout-icon: true
-    # use this image as the default image, used in listing
-    image: "assets/images/featured.webp"
     # set attributes for the title slide
     title-slide-attributes:
       # use this image as the title slide background

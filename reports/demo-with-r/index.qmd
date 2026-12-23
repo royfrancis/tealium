@@ -2,7 +2,7 @@
 title: "Quarto with R"
 author: "Roy Francis"
 description: "This document showcases the use of R."
-image: "/assets/images/featured.webp"
+image: "../../assets/images/featured.webp"
 format: html
 ---
 
@@ -290,7 +290,7 @@ iris |>
       Petal.Length = "Petal Length", Petal.Width = "Petal Width"
     ) |>
     tab_source_note(
-        source_note = md("Source: Iris data. Anderson, 1936; Fisher, 1936)")
+        source_note = md("Source: Iris data (Anderson, 1936; Fisher, 1936)")
     )
 ```
 
@@ -403,6 +403,7 @@ See Quarto's [figure documentation](https://quarto.org/docs/authoring/figures.ht
 
 -   Plots using base R are widely used and may be good enough for most situations.
 -   But they lack a consistent coding framework.
+
 
 ```{r}
 #| fig-height: 6

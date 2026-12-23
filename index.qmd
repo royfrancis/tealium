@@ -12,8 +12,8 @@ format:
     css: "assets/css/home.css"
     number-sections: false
     title-block-banner: false
-    page-layout: full
     anchor-sections: false
+    page-layout: full
 execute:
   freeze: false
 hero-gallery:

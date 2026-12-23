@@ -130,6 +130,7 @@ Here is how buttons are defined:
 
 Button sizes
 
+`[button]{.btn .btn-xs}`  [button]{.btn .btn-xs}  
 `[button]{.btn .btn-sm}`  [button]{.btn .btn-sm}  
 `[button]{.btn}`  [button]{.btn}  
 `[button]{.btn .btn-lg}`  [button]{.btn .btn-lg}  
@@ -173,6 +174,26 @@ date()
 ```
 
 Source code, that is, code that is syntax-highlighted or executed in a Quarto document, is not covered here in this document.
+
+**Code sizing**
+
+```
+[`Sys.Date()`]{.largest}
+[`Sys.Date()`]{.larger}
+[`Sys.Date()`]{.large}
+`Sys.Date()`
+[`Sys.Date()`]{.small}
+[`Sys.Date()`]{.smaller}
+[`Sys.Date()`]{.smallest}
+```
+
+[`Sys.Date()`]{.largest}\
+[`Sys.Date()`]{.larger}\
+[`Sys.Date()`]{.large}\
+`Sys.Date()`\
+[`Sys.Date()`]{.small}\
+[`Sys.Date()`]{.smaller}\
+[`Sys.Date()`]{.smallest}
 
 ## Lists
 
