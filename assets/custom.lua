@@ -87,3 +87,21 @@ function Meta(meta)
 
   return meta
 end
+
+-- load gallery photos only when they are about to be scrolled into view
+local function lazy_image(img)
+  img.attributes["loading"] = "lazy"
+  return img
+end
+
+function Div(div)
+  if div.classes:includes("raukr-gallery-parent") then
+    return div:walk({Image = lazy_image})
+  end
+end
+
+function Image(img)
+  if img.classes:includes("raukr-gallery-lead") then
+    return lazy_image(img)
+  end
+end
