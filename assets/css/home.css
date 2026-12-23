@@ -16,7 +16,7 @@
 
 :root {
   --hero-height: clamp(280px, 50vh, 650px); /* from the top of the page to the bottom of the hero, half the window so the page fits one screen */
-  --hero-overlap: clamp(calc(var(--hero-height) * 0.1), 8vw + 2rem, calc(var(--hero-height) * 0.1));
+  --hero-overlap: clamp(calc(var(--hero-height) * 0.1), 8vw + 2rem, calc(var(--hero-height) * 0.2));
 }
 
 /* the fixed header overlays the hero, so drop the padding quarto-nav.js sets inline for it Quarto's min-height for the content assumes that padding, so instead the page is at least the window height and the content takes up the space left, which keeps the footer at the bottom */
@@ -32,7 +32,8 @@ body {
   flex: 1 0 auto;
 }
 
-/* no extra space above the hero (Quarto adds a margin, and a padding on wide screens only), and none below the box either, so the page fits one screen */
+/* no extra space above the hero (Quarto adds a margin, and a padding on wide screens only),
+   and none below the box either, so the page fits one screen */
 #quarto-content > main.content {
   margin-top: 0;
   margin-bottom: 0;
@@ -58,7 +59,7 @@ body {
 
 .home-inner {
   background-color: #eaf2f3;
-  padding: 2em 4em;
+  padding: 1.75em 4em;
   box-shadow: var(--shadow-medium);
   background-image: url('../images/binary.svg');
   background-size: cover;
@@ -72,6 +73,29 @@ body {
   .home-inner {
     padding-inline: 1em;
   }
+}
+
+/* headings and text, tight so the box and the footer fit one screen below the hero */
+
+.home-inner h2 {
+  margin-top: 0;
+  margin-bottom: 0.15em;
+  padding-bottom: 0.15em;
+}
+
+.home-inner h3,
+.home-inner h4 {
+  margin-top: 0;
+  margin-bottom: 0.1em;
+}
+
+.home-inner h5 {
+  margin-top: 0;
+  margin-bottom: 0.6em;
+}
+
+.home-inner p {
+  margin-bottom: 0.6em;
 }
 
 /* headline, tagline and buttons */
@@ -103,7 +127,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75em;
-  margin-bottom: 1.5em;
+  margin-bottom: 0.75em;
 }
 
 .home-buttons p {
