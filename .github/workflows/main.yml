@@ -60,14 +60,16 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: 1.11.10
-      - run: quarto add --no-prompt quarto-ext/fontawesome
-      - run: quarto add --no-prompt mcanouil/quarto-collapse-output
-      - run: quarto add --no-prompt royfrancis/quarto-revealjs-header
+      - run: quarto --version
+      - run: quarto add --no-prompt royfrancis/quarto-brand-tealium
+      - run: quarto add --no-prompt royfrancis/quarto-footer
       - run: quarto add --no-prompt royfrancis/quarto-revealjs-pointer
       - run: quarto add --no-prompt royfrancis/quarto-accordion
       - run: quarto add --no-prompt royfrancis/quarto-leaflet
       - run: quarto add --no-prompt royfrancis/quarto-toastui
       - run: quarto add --no-prompt royfrancis/quarto-particles
+      - run: quarto add --no-prompt quarto-ext/fontawesome
+      - run: quarto add --no-prompt mcanouil/quarto-collapse-output
 
       - name: Render Quarto Project
         uses: quarto-dev/quarto-actions/render@v2
