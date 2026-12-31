@@ -1,0 +1,385 @@
+---
+title: "Brand Guidelines"
+subtitle: "Tealium design system"
+description: "Colors, typography, components, imagery and writing conventions used across the Tealium site and slides."
+date: ""
+toc: true
+toc-depth: 2
+number-sections: false
+format: tealium-html
+---
+
+```{=html}
+<style>
+  .brand-lead { font-size: 1.15em; max-width: 46rem; }
+  .brand-grid { display: grid; gap: 1rem; margin: 1.25rem 0 2rem; }
+  .brand-grid.cols-3 { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+  .brand-grid.cols-5 { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+  .brand-card { border: 1px solid var(--bs-border-color); border-radius: 0; overflow: hidden; }
+  .brand-card .body { padding: 0.9rem 1rem 1rem; }
+  .brand-card h3, .brand-card .name { margin: 0 0 0.25rem; font-size: 1.1rem; font-weight: 600; }
+  .brand-card p { margin: 0.25rem 0 0; font-size: 0.85em; }
+  .brand-card code { font-size: 0.8em; }
+  .swatch { display: flex; align-items: flex-end; justify-content: space-between; height: 5.5rem; padding: 0.6rem 0.8rem; font-weight: 700; }
+  .swatch .aa { font-size: 1.6rem; line-height: 1; }
+  .swatch .ratio { font-size: 0.75rem; font-weight: 600; text-align: right; }
+  .swatch.dark-text { color: var(--brand-ink); }
+  .swatch.light-text { color: var(--brand-white); }
+  .swatch.on-white { background: var(--brand-white); border-bottom: 1px solid var(--bs-border-color); }
+  .principle { border-top: 4px solid var(--brand-teal); }
+  .brand-bar { display: flex; height: 3rem; border-radius: 0; overflow: hidden; border: 1px solid var(--bs-border-color); margin: 1rem 0 0.4rem; }
+  .brand-bar div { display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; }
+  .brand-caption { font-size: 0.85em; color: var(--bs-secondary-color); }
+  .type-sample { display: grid; grid-template-columns: 7rem 1fr; gap: 0.25rem 1rem; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid var(--bs-border-color); }
+  .type-sample .label { font-size: 0.8em; color: var(--bs-secondary-color); }
+  .type-sample > div { margin: 0; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.75rem 0 1.5rem; }
+  .do-dont { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+  .do-dont > div { border: 1px solid var(--bs-border-color); border-radius: 0; padding: 0.9rem 1.1rem; }
+  .do-dont .do { border-top: 4px solid var(--brand-teal); }
+  .do-dont .dont { border-top: 4px solid var(--brand-berry); }
+  .do-dont h3 { margin-top: 0; font-size: 1.1rem; }
+  .do-dont ul { padding-left: 1.1rem; margin-bottom: 0; }
+  .brand-images td, .brand-images th { vertical-align: middle; }
+</style>
+```
+
+::: {.brand-lead}
+Tealium is crisp, readable and teal, with binary digits as its motif. This page documents the values the site and slides are built from, so new pages and courses stay visually consistent.
+:::
+
+## Principles {#principles}
+
+```{=html}
+<div class="brand-grid cols-3">
+  <div class="brand-card principle"><div class="body">
+    <div class="name">Calm</div>
+    <p>Pale dotted pages with soft teal tints. One accent color, square corners and light shadows.</p>
+  </div></div>
+  <div class="brand-card principle"><div class="body">
+    <div class="name">Readable</div>
+    <p>Dark slate body text, a clean geometric sans for reading and a fixed-width face for code. Generous line height and a restrained type scale.</p>
+  </div></div>
+  <div class="brand-card principle"><div class="body">
+    <div class="name">Consistent</div>
+    <p>Site and slides share one palette, one font stack and one corner radius. Both come from the tealium brand extension.</p>
+  </div></div>
+</div>
+```
+
+::: {.callout-note title="Source of truth"}
+Colors, fonts and styles come from the [tealium brand extension](https://github.com/royfrancis/quarto-brand-tealium), installed in `_extensions/royfrancis/tealium/`. Its [brand guidelines](https://royfrancis.github.io/quarto-brand-tealium/branding.html) list every color and component. This page covers how they are used in this template.
+:::
+
+## Colors {#colors}
+
+Teals carry the brand. Text uses a dark slate rather than pure black. Each swatch below shows the text color to use on it and the WCAG 2.x contrast ratio of that pairing. The name under each hex code is the name of the color in the brand, so `teal` is `var(--brand-teal)` in CSS.
+
+### Brand teals
+
+```{=html}
+<div class="brand-grid cols-5">
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-teal)"><span class="aa">Aa</span><span class="ratio">4.45:1<br>Large text</span></div>
+    <div class="body"><div class="name">Primary</div><code>#4c979f</code><p><code>teal</code><br>Accent, callout notes, rules and icons, pointer.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-teal-dark)"><span class="aa">Aa</span><span class="ratio">5.25:1<br>AA</span></div>
+    <div class="body"><div class="name">Primary dark</div><code>#37757d</code><p><code>teal-dark</code><br>Primary buttons and badges.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-teal-deep)"><span class="aa">Aa</span><span class="ratio">5.74:1<br>AA</span></div>
+    <div class="body"><div class="name">Primary deep</div><code>#2f6f77</code><p><code>teal-deep</code><br>Current page in the navbar, and links.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-teal-light)"><span class="aa">Aa</span><span class="ratio">8.61:1<br>AAA</span></div>
+    <div class="body"><div class="name">Secondary</div><code>#a6cbcf</code><p><code>teal-light</code><br>Secondary buttons and badges.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-mist)"><span class="aa">Aa</span><span class="ratio">11.47:1<br>AAA</span></div>
+    <div class="body"><div class="name">Tertiary</div><code>#d1e5e6</code><p><code>mist</code><br>Navbar, title banner, footer and tertiary buttons.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-mist-light)"><span class="aa">Aa</span><span class="ratio">13.55:1<br>AAA</span></div>
+    <div class="body"><div class="name">Tertiary light</div><code>#edf5f5</code><p><code>mist-light</code><br>Blockquote background.</p></div>
+  </div>
+</div>
+```
+
+### Text and code
+
+```{=html}
+<div class="brand-grid cols-5">
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-ink)"><span class="aa">Aa</span><span class="ratio">14.99:1<br>AAA</span></div>
+    <div class="body"><div class="name">Body</div><code>#1c2833</code><p><code>ink</code><br>Text and callout icons. Ratio is against white.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-steel)"><span class="aa">Aa</span><span class="ratio">5.77:1<br>AA</span></div>
+    <div class="body"><div class="name">Code</div><code>#496985</code><p><code>steel</code><br>Inline and block code. Ratio is against white.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-smoke)"><span class="aa">Aa</span><span class="ratio">13.75:1<br>AAA</span></div>
+    <div class="body"><div class="name">Code background</div><code>#f5f5f5</code><p><code>smoke</code><br>Code blocks and inline code.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-gray)"><span class="aa">Aa</span><span class="ratio">5.49:1<br>AA</span></div>
+    <div class="body"><div class="name">Muted text</div><code>#696969</code><p><code>gray</code><br>Captions and margin notes. Ratio is against white.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-frost)"><span class="aa">Aa</span><span class="ratio">14.56:1<br>AAA</span></div>
+    <div class="body"><div class="name">Page</div><code>#fafcfc</code><p><code>frost</code><br>Page background, under the dots.</p></div>
+  </div>
+</div>
+```
+
+### Callout colors
+
+Callout types show only in the header tint. Borders stay neutral (1px) and header text and icons use the body color.
+
+```{=html}
+<div class="brand-grid cols-5">
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-teal)"><span class="aa">Aa</span><span class="ratio">4.45:1<br>Large text</span></div>
+    <div class="body"><div class="name">Note</div><code>#4c979f</code><p><code>teal</code><br>Same as primary.</p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-sage)"><span class="aa">Aa</span><span class="ratio">4.92:1<br>AA</span></div>
+    <div class="body"><div class="name">Tip</div><code>#6b9f7f</code><p><code>sage</code></p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch light-text" style="background:var(--brand-berry)"><span class="aa">Aa</span><span class="ratio">5.16:1<br>AA</span></div>
+    <div class="body"><div class="name">Important</div><code>#b5495b</code><p><code>berry</code></p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-rust)"><span class="aa">Aa</span><span class="ratio">4.14:1<br>Large text</span></div>
+    <div class="body"><div class="name">Caution</div><code>#cf6a45</code><p><code>rust</code></p></div>
+  </div>
+  <div class="brand-card">
+    <div class="swatch dark-text" style="background:var(--brand-gold)"><span class="aa">Aa</span><span class="ratio">6.33:1<br>AA</span></div>
+    <div class="body"><div class="name">Warning</div><code>#d4a02f</code><p><code>gold</code></p></div>
+  </div>
+</div>
+```
+
+### Dark mode
+
+The site has a light and a dark mode, with a switch in the navbar. Slides use the light mode, unless a presentation sets `brand-mode: dark`. The swatches above are for the light mode, and these colors change in the dark mode:
+
+| Element | Light mode | Dark mode |
+|---|---|---|
+| Page | `frost` | `abyss` |
+| Text | `ink` | `fog` |
+| Headings | `ink` | `mist-light` |
+| Links | `teal-deep` | `teal-light` |
+| Navbar and title banner | `mist` | `lagoon` |
+| Secondary buttons and badges | `teal-light` | `lagoon` |
+| Tertiary buttons and badges | `mist` | `slate` |
+| Code text | `steel` | `steel-light` |
+| Inline code background | `smoke` | `slate` |
+| Code block background | `smoke` | `trench` |
+| Blockquote background | `mist-light` | `slate` |
+| Muted text | `gray` | `haze` |
+
+### Proportion
+
+Pages are mostly white and dark text, with teal used as an accent. Keep strong teal to small areas such as buttons, links and badges.
+
+```{=html}
+<div class="brand-bar">
+  <div style="flex:70;background:var(--brand-white);color:var(--brand-ink)">White and body text</div>
+  <div style="flex:15;background:var(--brand-mist);color:var(--brand-ink)">Tint</div>
+  <div style="flex:10;background:var(--brand-teal-light);color:var(--brand-ink)">Secondary</div>
+  <div style="flex:5;background:var(--brand-teal);color:var(--brand-ink)"></div>
+</div>
+<div class="brand-caption">Illustrative proportions, not a measured ratio.</div>
+```
+
+::: {.callout-important title="Teal is not for small text"}
+White text on `teal`, or `teal` text on white, is **3.37:1**, which is below AA. Keep `teal` for rules, icons and large type. Primary buttons and badges set `smoke` on `teal-dark` (4.81:1), and links use `teal-deep` (5.74:1 on white).
+:::
+
+## Typography {#typography}
+
+```{=html}
+<div class="brand-grid cols-3">
+  <div class="brand-card"><div class="body">
+    <div class="name" style="font-size:2rem;line-height:1.2">Albert Sans</div>
+    <p><strong>Headings and body.</strong> The first three heading levels use weight 600 and subtitles are light. Loaded from Google Fonts by the brand.</p>
+  </div></div>
+  <div class="brand-card"><div class="body">
+    <div class="name" style="font-size:2rem;line-height:1.2;font-family:'Fira Mono',monospace">Fira Mono</div>
+    <p><strong>Code.</strong> Loaded from Google Fonts by the brand. On the site, code is 0.85em of the surrounding text.</p>
+  </div></div>
+  <div class="brand-card"><div class="body">
+    <div class="name" style="font-size:2rem;line-height:1.2">18px</div>
+    <p><strong>Root size</strong> on the site. Slides use 27px on a 1280 by 720 canvas.</p>
+  </div></div>
+</div>
+```
+
+### Heading scale
+
+Headings follow a major second scale (ratio 1.125). `##` is the highest heading level used in content.
+
+```{=html}
+<div>
+  <div class="type-sample"><span class="label">H1, 1.802rem</span><div class="h1">Workshop title</div></div>
+  <div class="type-sample"><span class="label">H2, 1.602rem</span><div class="h2">Section heading</div></div>
+  <div class="type-sample"><span class="label">H3, 1.424rem</span><div class="h3">Subsection heading</div></div>
+  <div class="type-sample"><span class="label">H4, 1.266rem</span><div class="h4">Minor heading</div></div>
+  <div class="type-sample"><span class="label">H5, 1.125rem</span><div class="h5">Small heading</div></div>
+  <div class="type-sample"><span class="label">H6, 1rem</span><div class="h6">Smallest heading</div></div>
+</div>
+```
+
+### Size classes
+
+Apply to any span or div to scale text relative to its context. The same classes exist in reports and slides. Reports use a major third scale (ratio 1.25) and slides a perfect fourth (ratio 1.333).
+
+| Class | Reports | Slides | Example |
+|---|---|---|---|
+| `.largest` | 1.953em | 2.37em | [Tealium]{.largest} |
+| `.larger` | 1.563em | 1.778em | [Tealium]{.larger} |
+| `.large` | 1.25em | 1.333em | [Tealium]{.large} |
+| (default) | 1em | 1em | Tealium |
+| `.small` | 0.8em | 0.75em | [Tealium]{.small} |
+| `.smaller` | 0.64em | 0.563em | [Tealium]{.smaller} |
+| `.smallest` | 0.512em | 0.422em | [Tealium]{.smallest} |
+
+### Code
+
+Inline code such as `quarto render` uses the code color on a light background. Blocks have square corners and no border.
+
+```yaml
+format:
+  tealium-html:
+    subtitle: "Tealium quarto theme"
+```
+
+## Components {#components}
+
+Components have **square corners**. Buttons rest on a soft shadow, which flattens on hover as if they are pressed into the page. Bootstrap variants such as `btn-danger` take the supporting colors of the brand.
+
+### Buttons
+
+```{=html}
+<div class="btn-row">
+  <a class="btn btn-primary" href="#components">Primary</a>
+  <a class="btn btn-secondary" href="#components">Secondary</a>
+  <a class="btn btn-tertiary" href="#components">Tertiary</a>
+  <a class="btn btn-outline-secondary" href="#components">Outline</a>
+  <a class="btn btn-primary btn-sm" href="#components">Small</a>
+  <a class="btn btn-primary btn-xs" href="#components">Extra small</a>
+</div>
+```
+
+### Badges
+
+```{=html}
+<div class="btn-row">
+  <span class="badge">Primary</span>
+  <span class="badge badge-secondary">Secondary</span>
+  <span class="badge badge-tertiary">Tertiary</span>
+</div>
+```
+
+### Callouts
+
+::: {.callout-note title="Note"}
+Notes use the primary teal in the header tint.
+:::
+
+::: {.callout-tip title="Tip"}
+Tips use a muted sea green.
+:::
+
+::: {.callout-important title="Important"}
+Important callouts use a dusty red.
+:::
+
+::: {.callout-caution title="Caution"}
+Caution uses a burnt orange.
+:::
+
+::: {.callout-warning title="Warning"}
+Warnings use a golden yellow.
+:::
+
+### Blockquote and links
+
+> Blockquotes have a primary-colored left rule on a light teal tint.
+
+Links are underlined, in `teal-deep` on light pages and `teal-light` on dark pages. Here is an [example link](https://quarto.org).
+
+### Table
+
+| Element | Rule |
+|---|---|
+| Corner radius | 0 |
+| Callout border | 1px, neutral |
+| Table text | 0.85em |
+| Button shadow | soft, flatter on hover |
+| Navbar | `mist` background, 0.1em letter spacing |
+
+## Imagery {#imagery}
+
+The digits on title banners and slide covers come from the brand. A presentation can set a photo behind its cover with `title-slide-attributes`, or an illustration beside the title with `hero:`.
+
+| Preview | File | Used for | Size (px) |
+|---|---|---|---|
+| ![](assets/images/hero/hero-1.webp){width=140} | `assets/images/hero/hero-1.webp` | One of the homepage photos. All images in `assets/images/hero/` are shown in turn | 1800 by 1200 |
+| ![](assets/images/binary.svg){width=140} | `assets/images/binary.svg` | Digits behind the homepage text | vector |
+| ![](assets/images/cover.webp){width=140} | `assets/images/cover.webp` | Photo behind slide covers | 1920 by 1080 |
+| ![](assets/images/network.svg){width=140} | `assets/images/network.svg` | Last slide of the presentations | vector |
+| ![](assets/images/404.webp){width=140} | `assets/images/404.webp` | 404 page | 1667 by 683 |
+| ![](assets/images/featured.webp){width=140} | `assets/images/featured.webp` | Listing card thumbnail and placeholder | 1667 by 1250 |
+| ![](assets/images/seo.webp){width=140} | `assets/images/seo.webp` | Social preview (`og:image`) for pages without their own image | 2667 by 1334 |
+
+: {.brand-images}
+
+The homepage photos are shown in gray under a teal tint, so any photo fits the palette.
+
+### Logos
+
+The logo in the navbar, footer and slide header comes from the brand, with a version for dark mode. It is 24px high in the navbar, and 25px in the footer and slide header.
+
+| Preview | Name in the brand |
+|---|---|
+| [![](_extensions/royfrancis/tealium/assets/tealium.svg){width=140}]{style="display: inline-block; padding: 6px; background: var(--brand-white);"} | `tealium` |
+| [![](_extensions/royfrancis/tealium/assets/tealium-dark.svg){width=140}]{style="display: inline-block; padding: 6px; background: var(--brand-abyss);"} | `tealium-dark`, for dark mode and dark slides |
+
+Keep logos unaltered: do not recolor, stretch or rotate them.
+
+## Writing {#writing}
+
+```{=html}
+<div class="do-dont">
+  <div class="do">
+    <h3>Do</h3>
+    <ul>
+      <li>Use US English spelling.</li>
+      <li>Start with <code>##</code> as the highest heading level.</li>
+      <li>Use a comma, colon or semicolon where a dash might go.</li>
+      <li>Use placeholder names such as "John Doe" in template content.</li>
+      <li>Use <code>.fragment</code> to reveal slide content stepwise.</li>
+      <li>Keep code chunk options in Quarto style, such as <code>#| eval: false</code>.</li>
+    </ul>
+  </div>
+  <div class="dont">
+    <h3>Do not</h3>
+    <ul>
+      <li>Use em dashes.</li>
+      <li>Use <code>#</code> headings inside content.</li>
+      <li>Hard-code colors; use the brand variables, such as <code>var(--brand-teal)</code>.</li>
+      <li>Add a global <code>image:</code> to <code>format:</code>, which would override the social preview.</li>
+      <li>Copy brand styles into this project; change them in the brand extension.</li>
+      <li>Rely on color alone to separate calendar categories.</li>
+    </ul>
+  </div>
+</div>
+```
+
+::: {.callout-tip title="Changing the theme"}
+Change colors, fonts and shared styles in the [brand extension](https://github.com/royfrancis/quarto-brand-tealium), run `quarto update royfrancis/quarto-brand-tealium` here, then update the swatches on this page. Small tweaks for all pages of this site go in `assets/css/styles.css`. The homepage has its own `assets/css/home.css`.
+:::
