@@ -1,7 +1,6 @@
 ---
-title: "FAQs"
+title: "Frequently Asked Questions"
 pagetitle: "Frequently Asked Questions"
-description: "Frequently Asked Questions"
 toc: false
 date: ""
 sidebar: false

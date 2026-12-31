@@ -33,9 +33,6 @@ website:
         href: "home_faq.qmd"
       - text: "About"
         href: "home_about.qmd"
-      - icon: github
-        href: https://github.com/royfrancis/tealium
-        aria-label: "GitHub repository"
 
 page:
   footer:
