@@ -5,7 +5,7 @@ date: ""
 toc: false
 number-sections: false
 sidebar: false
-format: html
+format: tealium-html
 ---
 
 ::: {.panel-tabset}

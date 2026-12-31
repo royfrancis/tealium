@@ -5,12 +5,12 @@ date: ""
 toc: false
 number-sections: false
 sidebar: false
-format: html
+format: tealium-html
 ---
 
 ## Reports
 
-HTML report using the Quarto format `html`. View all reports on the [listing page](reports/).
+HTML report using the Quarto format `tealium-html`. View all reports on the [listing page](reports/).
 
 |Topic|Link|
 |---|---|
@@ -22,7 +22,7 @@ HTML report using the Quarto format `html`. View all reports on the [listing pag
 
 ## Slides
 
-Presentation using the Quarto `revealjs` format. View all slides on the [listing page](slides/).
+Presentation using the Quarto `tealium-revealjs` format. View all slides on the [listing page](slides/).
 
 |Topic|Link|
 |---|---|

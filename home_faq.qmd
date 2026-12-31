@@ -18,7 +18,7 @@ accordion:
       body: List your dietary requirements on the registration form. We will inform the restaurant, which offers alternatives and can prepare special meals when needed.
     - header: 5. What if I experience discrimination or harassment?
       body: Tell an organizer or staff member immediately if you experience or witness harassment, discrimination, or other inappropriate behavior.
-format: html
+format: tealium-html
 ---
 
 {{< accordion faq >}}

@@ -3,7 +3,7 @@ title: "Quarto"
 author: "Roy Francis"
 description: "This document showcases some of Quarto's built-in capabilities and demonstrates the custom theme, styles, and usage."
 image: "../../assets/images/featured.webp"
-format: html
+format: tealium-html
 accordion:
   - ac-1:
     - header: "**This is a header**"
@@ -1077,7 +1077,7 @@ The filter also exposes supported values from the **website**, **project**, and 
 
 `{{{< meta custom.website.site-url >}}}` {{< meta custom.website.site-url >}}  
 `{{{< meta custom.project.type >}}}` {{< meta custom.project.type >}}  
-`{{{< meta custom.format.html.quarto-required >}}}` {{< meta custom.format.html.quarto-required >}}  
+`{{{< meta custom.format.tealium-html.subtitle >}}}` {{< meta custom.format.tealium-html.subtitle >}}  
 
 Shortcodes are documented [here](https://quarto.org/docs/authoring/shortcodes.html).
 
@@ -1165,7 +1165,7 @@ leaflet:
 
     ```yaml
     format:
-      html:
+      tealium-html:
         css: my-theme.css
     ```
 -   See the [Quarto documentation](https://quarto.org/)

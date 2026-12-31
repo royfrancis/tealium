@@ -8,7 +8,7 @@ title-slide-attributes:
     data-background-image: "../../assets/images/cover.webp"
     data-background-size: "cover"
     data-background-opacity: "1"
-format: revealjs
+format: tealium-revealjs
 ---
 
 ## Heading 1

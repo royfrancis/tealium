@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-image: "../../assets/images/cover.webp"
   data-background-size: "cover"
   data-background-opacity: "1"
-format: revealjs
+format: tealium-revealjs
 ---
 
 ## Packages {visibility="hidden"}
@@ -20,6 +20,7 @@ library(tidyr)
 library(stringr)
 library(kableExtra)
 library(formattable)
+library(gt)
 library(DT)
 library(reactable)
 library(ggplot2)
@@ -27,6 +28,7 @@ library(htmltools)
 library(highcharter)
 library(plotly)
 library(ggiraph)
+library(dygraphs)
 library(networkD3)
 library(leaflet)
 library(crosstalk)

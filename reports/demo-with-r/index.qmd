@@ -3,7 +3,7 @@ title: "Quarto with R"
 author: "Roy Francis"
 description: "This document showcases the use of R."
 image: "../../assets/images/featured.webp"
-format: html
+format: tealium-html
 ---
 
 ```{r}
@@ -16,6 +16,7 @@ library(stringr)
 
 # tables
 library(knitr)
+library(rmarkdown) # paged tables
 library(htmlTable) # enhanced HTML tables
 library(kableExtra) # complete table
 library(formattable) # table with conditional formatting

@@ -4,7 +4,7 @@ toc: false
 date: ""
 sidebar: false
 format:
-  html:
+  tealium-html:
     number-sections: false
     anchor-sections: false
 ---

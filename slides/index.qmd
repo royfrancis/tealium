@@ -10,7 +10,7 @@ date: ""
 toc: false
 sidebar: false
 format:
-  html:
+  tealium-html:
     number-sections: false
     page-layout: full
 execute:

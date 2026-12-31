@@ -8,7 +8,7 @@ sidebar: false
 anchor-sections: false
 image: "assets/images/seo.webp"
 format:
-  html:
+  tealium-html:
     css: "assets/css/home.css"
     number-sections: false
     title-block-banner: false
