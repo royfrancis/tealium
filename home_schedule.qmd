@@ -32,22 +32,40 @@ toastui:
       - id: "session"
         name: "Session"
         color: inherit
-        backgroundColor: "#D1E5E6"
-        dragBackgroundColor: "#D1E5E6"
-        borderColor: "#4C979F"
+        backgroundColor:
+          light: "#D1E5E6"
+          dark: "#1F4A50"
+        dragBackgroundColor:
+          light: "#D1E5E6"
+          dark: "#1F4A50"
+        borderColor:
+          light: "#4C979F"
+          dark: "#8FC4CA"
       - id: "free"
         name: "Free"
         color: inherit
-        backgroundColor: "#F1EBDD"
-        dragBackgroundColor: "#F1EBDD"
-        borderColor: "#D9CBA8"
+        backgroundColor:
+          light: "#F1EBDD"
+          dark: "#453E2C"
+        dragBackgroundColor:
+          light: "#F1EBDD"
+          dark: "#453E2C"
+        borderColor:
+          light: "#D9CBA8"
+          dark: "#C4B48A"
       - id: "extra"
         name: "Extra"
         color: inherit
-        backgroundColor: "#F5E1DA"
-        dragBackgroundColor: "#F5E1DA"
-        borderColor: "#CF6A45"
-format: html
+        backgroundColor:
+          light: "#F5E1DA"
+          dark: "#55332A"
+        dragBackgroundColor:
+          light: "#F5E1DA"
+          dark: "#55332A"
+        borderColor:
+          light: "#CF6A45"
+          dark: "#E89573"
+format: tealium-html
 ---
 
 <!-- Remember to set first day of schedule and file path in the YAML above -->
